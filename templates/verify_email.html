@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Verify Your Email</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f9f9f9; padding: 20px;">
+    <div style="max-width: 600px; margin: auto; background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        <h2 style="color: #2c3e50;">Hello {{ name }},</h2>
+        <p style="font-size: 16px; color: #555555;">
+            Thank you for registering with us! To complete your registration, please verify your email address by entering the following One-Time Password (OTP):
+        </p>
+        <div style="font-size: 24px; font-weight: bold; background-color: #f0f0f0; padding: 10px 20px; margin: 20px 0; text-align: center; border-radius: 5px; letter-spacing: 2px;">
+            {{ otp }}
+        </div>
+        <p style="font-size: 14px; color: #888888;">
+            This OTP is valid for the next 10 minutes. If you didn’t request this, you can safely ignore this email.
+        </p>
+        <p style="margin-top: 30px; font-size: 16px; color: #555555;">
+            Cheers,<br>
+            The {{ brand_name | default("Support Team") }}
+        </p>
+    </div>
+</body>
+</html>
